@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleTask/ConsoleTask.csproj" />
+  <Project Path="LibraryTask/LibraryTask.csproj" />
+  <Project Path="WinFormsTask/WinFormsTask.csproj" />
+</Solution>
